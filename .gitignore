@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.data/
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+
+.context/4-scratchpad/
